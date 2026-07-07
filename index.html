@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <nav>
+        <h1>My Store</h1>
+        <input type="search" id="searchInput" placeholder="Search items...">
+        <button id="searchButton">Search</button>
+        <button id="cartBtn" class="cart-container">
+  <span>Shopping Cart</span>
+  <span id="cartCount" class="cart-badge">0</span>
+</button>
+     </nav>
+     <div class="filter-wrapper">
+  <label for="categoryFilter">Category:</label>
+  <select id="filters">
+    <option value="all">All Products</option>
+    <option value="elec">Electronics</option>
+    <option value="kitchen">Kitchen accessories</option>
+    <option value="spare">Spare parts</option>
+  </select>
+</div>
+<div id="products"></div>
+<div id="cartItems">
+<button id="closeCart">&times;</button>
+<h2>Your Cart</h2>
+<div id="cartContents"></div>
+<p id="cartTotal">Total: Ksh0.00</p>
+<button id="checkoutBtn">Checkout</button>
+</div>
+</body>
+</html>
